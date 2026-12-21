@@ -3,9 +3,7 @@
 I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I sleep like a mimir ;-;
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C160%20hrs%2049%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-8%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C161%20hrs%2020%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -15,7 +13,7 @@ I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I slee
 
 > 📦 348.9 kB Used in GitHub's Storage 
  > 
-> 🏆 474 Contributions in the Year 2026
+> 🏆 475 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,20 +24,20 @@ I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I slee
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                317 commits         ███████░░░░░░░░░░░░░░░░░░   29.22 % 
-🌆 Daytime                362 commits         ████████░░░░░░░░░░░░░░░░░   33.36 % 
-🌃 Evening                191 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.60 % 
-🌙 Night                  215 commits         █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+🌞 Morning                317 commits         ███████░░░░░░░░░░░░░░░░░░   29.19 % 
+🌆 Daytime                362 commits         ████████░░░░░░░░░░░░░░░░░   33.33 % 
+🌃 Evening                191 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
+🌙 Night                  216 commits         █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   197 commits         █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
-Tuesday                  128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Wednesday                195 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
-Thursday                 179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
-Friday                   276 commits         ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
-Saturday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Monday                   198 commits         █████░░░░░░░░░░░░░░░░░░░░   18.23 % 
+Tuesday                  128 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+Wednesday                195 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+Thursday                 179 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Friday                   276 commits         ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
+Saturday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
 Sunday                   70 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
 ```
 
@@ -50,42 +48,25 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Markdown                 25 mins             ████████░░░░░░░░░░░░░░░░░   33.94 % 
-PHP                      24 mins             ████████░░░░░░░░░░░░░░░░░   31.56 % 
-Twig                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-TOML                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Markdown                 25 mins             ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
+PHP                      24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
+Java                     22 mins             █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
+Twig                     14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
+TOML                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
 
 🔥 Editors: 
-VS Code                  1 hr 16 mins        █████████████████████████   99.85 % 
-Vscodium                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+VS Code                  1 hr 16 mins        ██████████████████░░░░░░░   70.64 % 
+IntelliJ IDEA            31 mins             ███████░░░░░░░░░░░░░░░░░░   29.25 % 
+Vscodium                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 🐱‍💻 Projects: 
-BTS-SIO-G1-2027-NEUROLINK1 hr 6 mins         ██████████████████████░░░   87.45 % 
-Unknown Project          9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
+BTS-SIO-G1-2027-NEUROLINK1 hr 6 mins         ███████████████░░░░░░░░░░   61.87 % 
+NEUROLINK-java           18 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+BTS-SIO-G1-2027-NEUROLINK13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+Unknown Project          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
 
 💻 Operating System: 
-Windows                  1 hr 16 mins        █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 3 mins (4.21%)
-
-✍️ 0 lines written by AI, 348 lines written by hand (0.0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.00 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 1 AI Prompts
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 92 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+Windows                  1 hr 48 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -105,7 +86,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:03:47 UTC
+ Last Updated on 21/12/2026 01:22:38 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
