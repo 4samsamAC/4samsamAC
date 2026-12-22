@@ -3,7 +3,7 @@
 I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I sleep like a mimir ;-;
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C161%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C162%20hrs%2014%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
@@ -11,7 +11,7 @@ I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I slee
 
 **🐱 My GitHub Data** 
 
-> 📦 348.9 kB Used in GitHub's Storage 
+> 📦 349.0 kB Used in GitHub's Storage 
  > 
 > 🏆 476 Contributions in the Year 2026
  > 
@@ -48,25 +48,24 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Markdown                 25 mins             ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
-PHP                      24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
-Java                     22 mins             █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
-Twig                     14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.45 % 
-TOML                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Java                     54 mins             ██████████░░░░░░░░░░░░░░░   40.33 % 
+Markdown                 25 mins             █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
+XML                      15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
+PHP                      10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+TOML                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
 
 🔥 Editors: 
-VS Code                  1 hr 16 mins        ██████████████████░░░░░░░   70.64 % 
-IntelliJ IDEA            31 mins             ███████░░░░░░░░░░░░░░░░░░   29.25 % 
-Vscodium                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
+IntelliJ IDEA            1 hr 25 mins        ████████████████░░░░░░░░░   62.71 % 
+VS Code                  50 mins             █████████░░░░░░░░░░░░░░░░   37.29 % 
 
 🐱‍💻 Projects: 
-BTS-SIO-G1-2027-NEUROLINK1 hr 6 mins         ███████████████░░░░░░░░░░   61.87 % 
-NEUROLINK-java           18 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
-BTS-SIO-G1-2027-NEUROLINK13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-Unknown Project          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+NEUROLINK-java           1 hr 11 mins        █████████████░░░░░░░░░░░░   52.91 % 
+BTS-SIO-G1-2027-NEUROLINK41 mins             ████████░░░░░░░░░░░░░░░░░   30.23 % 
+BTS-SIO-G1-2027-NEUROLINK13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Unknown Project          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
 
 💻 Operating System: 
-Windows                  1 hr 48 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -86,7 +85,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 20:44:22 UTC
+ Last Updated on 22/12/2026 05:15:05 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
