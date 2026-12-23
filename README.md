@@ -48,24 +48,24 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     54 mins             ██████████░░░░░░░░░░░░░░░   40.33 % 
-Markdown                 25 mins             █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
-XML                      15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-PHP                      10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
-TOML                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+Java                     54 mins             ████████████░░░░░░░░░░░░░   49.60 % 
+XML                      15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+Markdown                 12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Java Properties          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+PHP                      7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
 
 🔥 Editors: 
-IntelliJ IDEA            1 hr 25 mins        ████████████████░░░░░░░░░   62.71 % 
-VS Code                  50 mins             █████████░░░░░░░░░░░░░░░░   37.29 % 
+IntelliJ IDEA            1 hr 26 mins        ███████████████████░░░░░░   77.83 % 
+VS Code                  24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
 
 🐱‍💻 Projects: 
-NEUROLINK-java           1 hr 11 mins        █████████████░░░░░░░░░░░░   52.91 % 
-BTS-SIO-G1-2027-NEUROLINK41 mins             ████████░░░░░░░░░░░░░░░░░   30.23 % 
-BTS-SIO-G1-2027-NEUROLINK13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-Unknown Project          9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+NEUROLINK-java           1 hr 11 mins        ████████████████░░░░░░░░░   65.07 % 
+BTS-SIO-G1-2027-NEUROLINK24 mins             ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
+BTS-SIO-G1-2027-NEUROLINK13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+red                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 💻 Operating System: 
-Windows                  2 hrs 15 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 50 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -85,7 +85,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 18:40:51 UTC
+ Last Updated on 23/12/2026 04:31:25 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
