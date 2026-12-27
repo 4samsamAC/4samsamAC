@@ -48,22 +48,21 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     54 mins             ████████████████░░░░░░░░░   63.73 % 
-XML                      15 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.77 % 
-Java Properties          9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
-Properties               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-SQL                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+Java                     54 mins             ████████████████░░░░░░░░░   64.32 % 
+XML                      15 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
+Java Properties          9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Properties               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+SQL                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 
 🔥 Editors: 
-IntelliJ IDEA            1 hr 26 mins        █████████████████████████   100.00 % 
+IntelliJ IDEA            1 hr 25 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-NEUROLINK-java           1 hr 11 mins        █████████████████████░░░░   83.60 % 
-BTS-SIO-G1-2027-NEUROLINK13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-red                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+NEUROLINK-java           1 hr 11 mins        █████████████████████░░░░   84.37 % 
+BTS-SIO-G1-2027-NEUROLINK13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
 
 💻 Operating System: 
-Windows                  1 hr 26 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 25 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -83,7 +82,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 17:16:11 UTC
+ Last Updated on 27/12/2026 03:56:49 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
