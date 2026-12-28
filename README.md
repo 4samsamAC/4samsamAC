@@ -48,21 +48,19 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     54 mins             ████████████████░░░░░░░░░   64.32 % 
-XML                      15 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-Java Properties          9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-Properties               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
-SQL                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Java                     32 mins             ███████████████░░░░░░░░░░   59.98 % 
+XML                      15 mins             ███████░░░░░░░░░░░░░░░░░░   28.45 % 
+Java Properties          3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
+Properties               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
 
 🔥 Editors: 
-IntelliJ IDEA            1 hr 25 mins        █████████████████████████   100.00 % 
+IntelliJ IDEA            53 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-NEUROLINK-java           1 hr 11 mins        █████████████████████░░░░   84.37 % 
-BTS-SIO-G1-2027-NEUROLINK13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
+NEUROLINK-java           53 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 25 mins        █████████████████████████   100.00 % 
+Windows                  53 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -82,7 +80,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 17:44:20 UTC
+ Last Updated on 28/12/2026 04:23:49 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
