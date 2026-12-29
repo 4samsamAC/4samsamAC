@@ -48,19 +48,16 @@ Sunday                   70 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     32 mins             ███████████████░░░░░░░░░░   59.98 % 
-XML                      15 mins             ███████░░░░░░░░░░░░░░░░░░   28.45 % 
-Java Properties          3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-Properties               2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-IntelliJ IDEA            53 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-NEUROLINK-java           53 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  53 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -80,7 +77,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 21:56:17 UTC
+ Last Updated on 29/12/2026 05:41:14 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
