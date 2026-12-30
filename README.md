@@ -3,17 +3,17 @@
 I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I sleep like a mimir ;-;
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C162%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C163%20hrs%2034%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.63%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-248.67%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 349.0 kB Used in GitHub's Storage 
  > 
-> 🏆 442 Contributions in the Year 2026
+> 🏆 443 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -24,21 +24,21 @@ I try hard the learning Zig, :O And when I don't code, I try hard osu! Or I slee
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                244 commits         ██████░░░░░░░░░░░░░░░░░░░   25.13 % 
-🌆 Daytime                362 commits         █████████░░░░░░░░░░░░░░░░   37.28 % 
-🌃 Evening                151 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
-🌙 Night                  214 commits         ██████░░░░░░░░░░░░░░░░░░░   22.04 % 
+🌞 Morning                244 commits         ██████░░░░░░░░░░░░░░░░░░░   25.10 % 
+🌆 Daytime                362 commits         █████████░░░░░░░░░░░░░░░░   37.24 % 
+🌃 Evening                151 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+🌙 Night                  215 commits         ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   160 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
-Tuesday                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
-Wednesday                194 commits         █████░░░░░░░░░░░░░░░░░░░░   19.98 % 
-Thursday                 179 commits         █████░░░░░░░░░░░░░░░░░░░░   18.43 % 
-Friday                   198 commits         █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
+Monday                   160 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
+Tuesday                  133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Wednesday                195 commits         █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
+Thursday                 179 commits         █████░░░░░░░░░░░░░░░░░░░░   18.42 % 
+Friday                   198 commits         █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
 Saturday                 40 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
-Sunday                   67 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Sunday                   67 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
 ```
 
 
@@ -48,16 +48,23 @@ Sunday                   67 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Java                     39 mins             ████████████░░░░░░░░░░░░░   49.77 % 
+PHP                      28 mins             █████████░░░░░░░░░░░░░░░░   35.28 % 
+Markdown                 5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+IDEA_MODULE              3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+YAML                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+IntelliJ IDEA            43 mins             ██████████████░░░░░░░░░░░   54.44 % 
+VS Code                  36 mins             ███████████░░░░░░░░░░░░░░   45.56 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+BTS-SIO-G1-2027-NEUROLINK43 mins             ██████████████░░░░░░░░░░░   54.44 % 
+BTS-SIO-G1-2027-NEUROLINK30 mins             ██████████░░░░░░░░░░░░░░░   38.16 % 
+poc-authentification     5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  1 hr 19 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -77,7 +84,7 @@ Python                   2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/4samsamAC/4samsamAC/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 19:33:46 UTC
+ Last Updated on 30/12/2026 04:41:32 UTC
 <!--END_SECTION:waka-->
 <img align="center" src="https://wakatime.com/share/@05e9693c-ae09-4eda-80e1-420e9727a814/cd575566-5d1a-4a1b-bd1b-7821aa98ed37.svg"/>
 <!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=4samsamAC&bg_color=2f3640&color=00a8ff&line=82ccdd&point=00a8ff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
